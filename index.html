@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSC-SOC Member Feedback</title>
+  <!-- Font Import -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1 id="title">CSC-SOC Member Feedback</h1>
+    <p id="description">Help us grow by sharing your experience and ideas!</p>
+
+    <form id="survey-form">
+      <label id="name-label" for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="e.g. Jethro Mark Bejec" required/>
+
+      <label id="email-label" for="email">School Email</label>
+      <input type="email" id="email" name="email" placeholder="e.g. jdbejec@student.hau.edu.ph" required/>
+
+      <label id="number-label" for="number">Year Level</label>
+      <input type="number" id="number" name="year" min="1" max="4" placeholder="1 to 4" required/>
+
+      <label for="dropdown">Your Program</label>
+      <select id="dropdown" name="program" required>
+        <option disabled selected value="">Select your Program</option>
+        <option value="bsit">BSIT</option>
+        <option value="bscs">BSCS</option>
+        <option value="bscyb">BSCYB</option>
+        <option value="bsemc">BSEMC</option>
+        <option value="other">Other</option>
+      </select>
+
+      <p>How would you rate your overall experience with CSC-SOC?</p>
+      <label><input type="radio" name="experience" value="excellent" /> Excellent</label>
+      <label><input type="radio" name="experience" value="good" /> Good</label>
+      <label><input type="radio" name="experience" value="fair" /> Fair</label>
+      <label><input type="radio" name="experience" value="poor" /> Poor</label>
+
+      <p>What CSC-SOC activities are you interested in? (Select all that apply)</p>
+      <label><input type="checkbox" name="interests" value="coding" /> Coding Workshops</label>
+      <label><input type="checkbox" name="interests" value="cdays" /> SOC Days</label>
+      <label><input type="checkbox" name="interests" value="volunteering" /> Volunteering & Outreach</label>
+      <label><input type="checkbox" name="interests" value="fun" /> Social & Bonding Events</label>
+
+      <label for="comments">What improvements or events would you like to see?</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Your ideas, suggestions, or shoutouts..."></textarea>
+
+      <button type="submit" id="submit">Submit Survey</button>
+    </form>
+  </div>
+</body>
+</html>
